@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7193eaabcb1ff43b63c31feda2591f, type: 3}
+  m_Name: MetalDef
+  m_EditorClassIdentifier: 
+  id: MetalDef
+  displayName: 
+  icon: {fileID: -7356278160019791680, guid: a36e0913a6e01f6458597b318dd52f6b, type: 3}
+  prefab: {fileID: 2288742467967113940, guid: 465a866087352f044bc57cb6bb545892, type: 3}
+  type: 0
+  value: 0
+  cost: 0
+  corruptionChance: 0

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7193eaabcb1ff43b63c31feda2591f, type: 3}
+  m_Name: WaterDef
+  m_EditorClassIdentifier: 
+  id: WaterDef
+  displayName: 
+  icon: {fileID: -3255423804988991154, guid: 821baad88c1c3ea49a63842d273e6b19, type: 3}
+  prefab: {fileID: 5920292631813648119, guid: eb28953a46af8f14ca18c2a3f4b8d69d, type: 3}
+  type: 0
+  value: 0
+  cost: 0
+  corruptionChance: 0

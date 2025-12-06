@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f8b742d505cd9b4b8970d10dc811fc7, type: 3}
+  m_Name: CardCombinationDatabase
+  m_EditorClassIdentifier: 
+  upgradeRules: []
+  recipeRules:
+  - cardA: FireDef
+    cardB: AirDef
+    result: ExplosionDef
+    cost: 0
+  - cardA: WaterDef
+    cardB: AirDef
+    result: SteamDef
+    cost: 0
+  - cardA: EarthDef
+    cardB: FireDef
+    result: LavaDef
+    cost: 0
+  - cardA: FireDef
+    cardB: LightningDef
+    result: PlasmaDef
+    cost: 0
+  - cardA: AirDef
+    cardB: LightningDef
+    result: LightningStormDef
+    cost: 0
+  - cardA: MetalDef
+    cardB: FireDef
+    result: ForgeDef
+    cost: 0
+  - cardA: WaterDef
+    cardB: FireDef
+    result: SteamDef
+    cost: 0
+  - cardA: HolyDef
+    cardB: WaterDef
+    result: HolyWaterDef
+    cost: 0

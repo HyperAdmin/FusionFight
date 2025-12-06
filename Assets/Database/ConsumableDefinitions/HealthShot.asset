@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11b4b4c104c59d74281115205b78a80f, type: 3}
+  m_Name: HealthShot
+  m_EditorClassIdentifier: 
+  id: HealthShot
+  displayName: HealthShot
+  icon: {fileID: 21300000, guid: d584f04be77b8f947a7bec11a33c921a, type: 3}
+  prefab: {fileID: 8116627332920370585, guid: 2c29c66300fcf7748bdfd9d4b87280d8, type: 3}
+  description: 
+  healAmount: 0
+  blockAmount: 0
+  turretCount: 0

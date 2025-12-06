@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7193eaabcb1ff43b63c31feda2591f, type: 3}
+  m_Name: SteamDef
+  m_EditorClassIdentifier: 
+  id: SteamDef
+  displayName: 
+  icon: {fileID: 7414671344223920892, guid: f8292c5b00b3dfa41ac01778a78d7707, type: 3}
+  prefab: {fileID: 4229686776948244449, guid: f4c26dc6ef7be4040bfafcaea40985bb, type: 3}
+  type: 0
+  value: 0
+  cost: 0
+  corruptionChance: 0

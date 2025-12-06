@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7193eaabcb1ff43b63c31feda2591f, type: 3}
+  m_Name: MagnetismDef
+  m_EditorClassIdentifier: 
+  id: MagnetismDef
+  displayName: 
+  icon: {fileID: -1787596302959900569, guid: 821d9eb001a93684eb6a1058fa5754ba, type: 3}
+  prefab: {fileID: 2860476087081601099, guid: c2a1911d7fdf6aa4d8ac59e119797061, type: 3}
+  type: 0
+  value: 0
+  cost: 0
+  corruptionChance: 0
